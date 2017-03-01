@@ -1,6 +1,6 @@
 Week | Oskar | Abdul | Majed | All
 -----|-------|-------|-------|----
-Spring Beak | Code internal.py (finds GC + phred)|Code external.py(iterates through file + argparse)|Explore tools for use further down the line| Make flow chart and slides for presentation
+Spring Beak | Code internal.py (finds GC + phred)|Code external.py(iterates through file + argparse)|Explore tools for use further down the line| Make flow chart and slides for presentation, filter by kmers? <-- What does this mean
 March 13 ||||Prepare for presentation (slides/meet and rehearse/flow chart)
 March 20 ||||Remove duplicates (FastUniq) + kmers
 March 27 ||||Trim adapter sequences and eliminate bad bases and Group presentation (5 mins)
